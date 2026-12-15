@@ -163,7 +163,8 @@ endorsed by any authority named on it.
   own knowledge. Say if you would rather opt out of training only.
 - **FAQ wording**: `/ar/faq/` and `/en/faq/` restate facts already on the
   site. Read them once as the company's official answers.
-- **Google Business Profile**: the address (Olaya Street, Riyadh) is now on
+- **Google Business Profile**: the national address (2829 Prince Nayef Bin Abdulaziz
+  Street, King Fahd District, Riyadh 12271) is now on
   the site and in the structured data. A Business Profile with the same name,
   address and phone strengthens local search and map results.
 - **A story for the mark**: the brand book explains the symbol — the T of
