@@ -70,9 +70,13 @@ export function buildGraph({ lang, route, title, description, site, noindex = fa
     telephone: copy.common.phoneDial,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: lang === 'ar' ? 'شارع العليا' : 'Olaya Street',
+      streetAddress:
+        lang === 'ar'
+          ? '2829 شارع الأمير نايف بن عبدالعزيز، حي الملك فهد'
+          : '2829 Prince Nayef Bin Abdulaziz Street, King Fahd District',
       addressLocality: lang === 'ar' ? 'الرياض' : 'Riyadh',
       addressRegion: lang === 'ar' ? 'منطقة الرياض' : 'Riyadh Region',
+      postalCode: '12271',
       addressCountry: 'SA',
     },
     areaServed: country,
