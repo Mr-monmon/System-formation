@@ -1,0 +1,19 @@
+// Config for the "tashkeeltech" Worker that Workers Builds deploys with a
+// plain `npx wrangler deploy`. Without a wrangler.jsonc at the root, Wrangler
+// auto-configures the project by running `astro add cloudflare`, and the
+// current adapter then stops the build. This file serves dist/ as static
+// assets only, which is what that Worker has served so far.
+//
+// Cloudflare Pages skips a Wrangler file without `pages_build_output_dir`, so
+// the Pages build is unaffected. The full Worker with the contact endpoint is
+// in wrangler.workers.jsonc (`npm run cf:deploy`).
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "tashkeeltech",
+  "compatibility_date": "2026-09-21",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
